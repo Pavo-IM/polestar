@@ -2007,7 +2007,7 @@ fn the_header_menu_picker_new_tab_compact_transparent_lock_destructive_items_ask
 	.remove(0);
 	assert_eq!(
 		out["items"],
-		json!(["All steps", "Choose guide", "Go to\u{2026}", "Open in new tab", "Quick settings", "Settings", "Reset guide progress", "Reset everything"]),
+		json!(["All steps", "Choose guide", "Go to\u{2026}", "Open in new tab", "Class Coach", "Plan My Session", "Resume From Here", "Quick settings", "Settings", "Reset guide progress", "Reset everything"]),
 		"each group A to Z; Skip, the bug and Lookup are in the header, so not in the menu; Go to\u{2026} and All steps, its header button not showing here, are; nothing to hand in, nothing to clean and the default size leave out their rows"
 	);
 	assert_eq!(out["bar"], json!(["Compact mode", "Super compact", "Transparent", "Lock window", "Pause"]), "the window's toggles are the bar on top");
