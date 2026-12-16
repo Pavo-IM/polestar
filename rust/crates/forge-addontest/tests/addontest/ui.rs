@@ -2044,8 +2044,9 @@ fn the_menu_offers_the_quest_log_cleanup_with_its_count_and_leaves_it_out_when_t
 		Polestar.RoutePlan.Unneeded = function() return nil end
 		emit({ two = two, before = before, opened = opened, none = none, unsettled = items() })"#)
 	.remove(0);
+	assert_eq!(out["two"][4], "Quest Blocker", "the guide group ends with the blocker");
 	assert_eq!(
-		out["two"][4], "Clean up quest log (2)",
+		out["two"][5], "Clean up quest log (2)",
 		"the quest log's group, after the guide's (Go to\u{2026} and All steps among them, its header button not showing here); nothing to hand in, so no hand-in row"
 	);
 	assert_eq!(out["before"], false);
