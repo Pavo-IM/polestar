@@ -353,4 +353,4 @@ function R.ShowStart()
 end
 ns.RegisterCommand("resumefromhere", R.Show, title)
 ns.RegisterCommand("catchup", R.ShowStart, L["Find a leveling guide from your current progress"])
-UI.RegisterSection({key=key, label=title, order=46, icon="guides", build=build, render=render})
+UI.RegisterSection({key=key, label=L["Resume"], order=46, icon="guides", build=build, render=render})

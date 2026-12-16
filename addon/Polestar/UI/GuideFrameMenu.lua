@@ -156,7 +156,6 @@ ns.UI.GuideFrame.Part(function(GF)
 		if hasGuide and UI.StepList and not inHeader("AllSteps") then
 			add({ text = L["All steps"], icon = "layers", checked = UI.StepList.On() or nil, onClick = function() UI.StepList.Toggle() end })
 		end
-		group()
 		if not lite then
 			if UI.ResumeFromHere then
 				add({ text = hasGuide and L["Resume From Here"] or L["Find starting guide"], icon = "guides",
@@ -169,6 +168,7 @@ ns.UI.GuideFrame.Part(function(GF)
 				add({ text = L["Plan My Session"], icon = "icon-goto", onClick = UI.SessionPlanner.Show })
 			end
 		end
+		group()
 		-- Free mode (Lookup/Free.lua): on or off, and while on its order and the quests left out.
 		if not lite and has("free") then
 			for _, it in ipairs(ns.Free and ns.Free.MenuItems() or {}) do add(it) end

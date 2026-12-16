@@ -259,7 +259,7 @@ end
 
 S.Controls, S.Rows = controls, rows
 ns.RegisterCommand("session", S.Show, TITLE)
-UI.RegisterSection({key = KEY, label = TITLE, icon = "icon-goto", order = 48, build = build, render = refresh})
+UI.RegisterSection({key = KEY, label = L["Session Plan"], icon = "icon-goto", order = 48, build = build, render = refresh})
 ns.On("QUESTDB_UPDATED", schedule)
 ns.RegisterEvent("QUEST_LOG_UPDATE", schedule)
 ns.RegisterEvent("ZONE_CHANGED_NEW_AREA", schedule)
